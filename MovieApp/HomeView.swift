@@ -8,8 +8,33 @@
 import SwiftUI
 
 struct HomeView: View {
+    let heroTestTitle = Constants.testTitleURL
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack{
+            AsyncImage(url: URL(string: heroTestTitle)){ image in
+                image
+                    .resizable()
+                    .scaledToFill()
+            } placeholder: {
+                ProgressView()
+            }
+        }
+        
+        HStack{
+            Button{
+                
+            } label: {
+               Text(Constants.playString)
+                    .ghostButton()
+            }
+            Button{
+                
+            } label: {
+               Text(Constants.downloadString)
+                    .ghostButton()
+            }
+        }
     }
 }
 
