@@ -1,5 +1,5 @@
 //
-//  Constant.swift
+//  Constants.swift
 //  MovieApp
 //
 //  Created by Zawad on 1/6/26.
@@ -16,6 +16,8 @@ struct Constants{
     static let downloadString = "Download"
     static let playString = "Play"
     static let trendingMovieString = "Trending Movie"
+    static let trendingTVString = "Trending TV"
+    static let popularString = "Popular"
     
     static let homeIconString = "house"
     static let upcomingIconString = "play.circle"

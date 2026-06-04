@@ -16,7 +16,7 @@ struct ContentView: View {
         TabView{
             
             Tab(Constants.homeString, systemImage: Constants.homeIconString){
-                Text(Constants.homeString)
+                HomeView()
             }
             
             Tab(Constants.UpcomingString, systemImage: Constants.upcomingIconString){
